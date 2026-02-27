@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>김민수 — 자기소개</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site">
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <div class="avatar-wrap">
+          <button id="avatarBtn" class="avatar-btn" aria-label="프로필 확대">
+            <img src="avatar.png" alt="프로필 사진" class="avatar">
+          </button>
+        </div>
+        <h1 class="name">김민수</h1>
+        <p class="role">소프트웨어 개발자</p>
+        <nav class="side-nav">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="meta">스타트업 웹 개발 · 풀스택 · 사용자 중심</div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <section class="hero" id="about">
+        <div class="hero-inner">
+          <p class="hello">안녕하세요, 저는</p>
+          <h2 class="big-name">김민수.</h2>
+          <p class="subtitle">사용자에게 가치 있는 서비스를 만드는 소프트웨어 개발자입니다.</p>
+          <p class="lead">대학에서 컴퓨터공학을 전공했고, 졸업 후 2년간 스타트업에서 웹 개발을 담당했습니다. 사용자 경험 개선과 실용적인 기술 도입에 관심이 많습니다.</p>
+          <div class="hero-actions">
+            <a href="#experience" class="btn">더 알아보기</a>
+            <button id="printBtn" class="btn ghost">인쇄</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="experience">
+        <h3>지원 동기 및 포부</h3>
+        <p>귀사는 혁신적인 기술력과 우수한 개발 문화로 업계에서 인정받고 있으며, 이러한 환경에서 저의 기술적 역량을 더욱 발전시키고 의미 있는 프로젝트에 기여하고 싶습니다.</p>
+        <h4>성격의 장단점</h4>
+        <ul>
+          <li>꾸준한 학습 의지 — 온라인 강의와 사이드 프로젝트로 기술을 확장합니다.</li>
+          <li>협업과 소통 — 팀 내에서 원활한 커뮤니케이션과 목표 달성을 중요시합니다.</li>
+          <li>문제 해결 지향적 — 다양한 접근으로 기술적 이슈를 해결합니다.</li>
+        </ul>
+        <p><strong>단점:</strong> 완벽주의 성향을 조절하기 위해 우선순위 설정과 일정 관리 연습을 하고 있습니다.</p>
+      </section>
+
+      <section class="content-section" id="projects">
+        <h3>학창시절 및 프로젝트</h3>
+        <p>대학교 3학년 때 교내 해커톤에서 "지역 상권 활성화 앱"으로 우수상을 수상했습니다. 팀장으로서 React Native로 모바일 앱을 완성했고, 백엔드 API 설계부터 프런트엔드까지 풀스택 경험을 쌓았습니다.</p>
+        <p>학회 활동을 통해 후배 멘토링을 했으며, 복잡한 개념을 쉽게 설명하는 능력을 길렀습니다.</p>
+      </section>
+
+      <section class="content-section" id="contact">
+        <h3>입사 후 포부</h3>
+        <p>단기적으로는 팀과 빠르게 융화되어 맡은 업무를 성실히 수행하겠습니다. 중장기적으로는 기술 리더로 성장하여 주니어를 멘토링하고 개발 프로세스 개선에 기여하겠습니다.</p>
+      </section>
+
+      <footer class="site-footer">
+        <div>원본: 자기소개서 텍스트 파일.txt</div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Image modal -->
+  <div id="imgModal" class="img-modal" aria-hidden="true">
+    <div class="img-modal-inner">
+      <button class="modal-close" aria-label="닫기">×</button>
+      <img src="avatar.png" alt="프로필 전체" class="modal-img">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
